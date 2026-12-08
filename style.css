@@ -1,0 +1,7 @@
+body{margin:0;background:#F7F2E7;color:#2B2520;font:17px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}
+main,header,footer{max-width:680px;margin:0 auto;padding:16px 20px}
+header a.brand{font:700 22px ui-serif,Georgia,serif;color:#BF3A22;text-decoration:none}
+h1{font-family:ui-serif,"Hiragino Mincho ProN",Georgia,serif;line-height:1.35}
+h2{font-size:18px;margin-top:28px}a{color:#BF3A22}footer{font-size:14px;color:#6E655A}
+html[lang=en] [data-l=ja],html[lang=ja] [data-l=en]{display:none}
+@media (prefers-color-scheme:dark){body{background:#171512;color:#EFE8DA}a,header a.brand{color:#FF7A5C}footer{color:#B3A999}}
